@@ -17,7 +17,7 @@ def create_fetch_url_tool(mcp):
     return fetch_url
 
 
-if __name__ == "__main__":
+def main():
     parser = argparse.ArgumentParser(
         description="Run MCP server with optional transport and port"
     )
@@ -37,3 +37,7 @@ if __name__ == "__main__":
         # Register the tool
         create_fetch_url_tool(mcp)
         mcp.run()
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,25 @@
+[project]
+name = "iflow-mcp_davidshtian-mcp-on-aws-bedrock"
+version = "0.1.0"
+description = "A simple and clear example for implementation and understanding Anthropic MCP (on AWS Bedrock)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27.0",
+    "mcp>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+mcp-fetch-url = "fetch_url_mcp_server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+exclude = [
+    "*.pyc",
+    "__pycache__",
+]
